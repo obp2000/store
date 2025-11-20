@@ -1,0 +1,31 @@
+{
+  "mcpServers": {
+    "rails": {
+      "command": "rails-mcp-server",
+      "type": "command"
+    },
+    "context7": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp"
+      ]
+    },
+    "github-remote": {
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer GITHUB_PAT"
+      }
+    },
+    "postgres": {
+      "command": "uvx",
+      "args": [
+        "postgres-mcp",
+        "--access-mode=unrestricted"
+      ],
+      "env": {
+        "DATABASE_URI": "postgresql://postgres:postgres@db:5432/scratch_development"
+      }
+    }
+  }
+}
